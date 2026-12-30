@@ -3,4 +3,4 @@
   <img src="./banner.gif" alt="predator65" width="100%">
 </picture>
 
-Merhaba! Python 3 öğreniyorum. Burada kendi projelerimi, onları geliştirirken karşılaştığım sorunları ve bulduğum çözümleri paylaşıyorum.
+Hi! I'm learning Python 3. This is where I share my projects, the challenges I run into, and how I solve them.
